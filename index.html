@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DCOLLECTIVE – Agence touristique haut de gamme. Explorez le monde avec des expériences uniques et des destinations inoubliables." />
+  <title>DCOLLECTIVE – Agence Touristique</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts : Playfair Display (display) + Inter (corps) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER / NAVIGATION
+  ============================================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav__logo" aria-label="DCOLLECTIVE – Retour en haut">
+        <span class="logo__d">D</span><span class="logo__collective">COLLECTIVE</span>
+      </a>
+
+      <!-- Liens de navigation (desktop) -->
+      <ul class="nav__list" id="navList">
+        <li><a href="#destinations" class="nav__link">Destinations</a></li>
+        <li><a href="#why-us"       class="nav__link">Pourquoi nous</a></li>
+        <li><a href="#services"     class="nav__link">Services</a></li>
+        <li><a href="#gallery"      class="nav__link">Galerie</a></li>
+        <li><a href="#testimonials" class="nav__link">Avis</a></li>
+        <li><a href="#contact"      class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- Bouton CTA -->
+      <a href="#contact" class="btn btn--gold nav__cta">Réserver</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+
+    </nav>
+  </header>
+
+
+  <!-- =============================================
+       HERO
+  ============================================= -->
+  <section class="hero" id="hero">
+    <!-- Overlay gradient sur l'image de fond -->
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content container">
+      <p class="hero__eyebrow reveal">Agence touristique premium</p>
+      <h1 class="hero__title reveal">Explorez le monde<br>avec <span class="hero__brand">DCOLLECTIVE</span></h1>
+      <p class="hero__subtitle reveal">Des expériences uniques, des destinations inoubliables.</p>
+      <div class="hero__actions reveal">
+        <a href="#destinations" class="btn btn--outline-white">Découvrir</a>
+        <a href="#contact"      class="btn btn--gold">Réserver maintenant</a>
+      </div>
+    </div>
+
+    <!-- Indicateur de défilement -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       NOS DESTINATIONS
+  ============================================= -->
+  <section class="section destinations" id="destinations">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Explorez</p>
+        <h2 class="section__title">Nos Destinations</h2>
+        <p class="section__subtitle">Chaque voyage est une histoire. Choisissez la vôtre.</p>
+      </div>
+
+      <div class="destinations__grid">
+
+        <!-- Carte 1 – Sénégal -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=600&q=80')"></div>
+            <span class="dest-card__badge">Afrique</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">Sénégal</h3>
+            <p class="dest-card__desc">Terre de Téranga, plages dorées et culture vibrante de Dakar à Saint-Louis.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>890 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 2 – Maroc -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1539020140153-e479b8571f29?w=600&q=80')"></div>
+            <span class="dest-card__badge">Afrique du Nord</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">Maroc</h3>
+            <p class="dest-card__desc">Médinas labyrinthiques, dunes sahariennes et riads somptueux vous attendent.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>750 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 3 – Zanzibar -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1586861203927-800a5acdcc4d?w=600&q=80')"></div>
+            <span class="dest-card__badge">Océan Indien</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">Zanzibar</h3>
+            <p class="dest-card__desc">Eaux turquoise, épices envoûtantes et Stone Town inscrite au patrimoine mondial.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>1 290 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 4 – Dubaï -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80')"></div>
+            <span class="dest-card__badge">Moyen-Orient</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">Dubaï</h3>
+            <p class="dest-card__desc">Luxe sans frontières, architecture vertigineuse et désert doré à portée de main.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>1 100 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 5 – Maldives -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1573843981267-be1fb23e0d24?w=600&q=80')"></div>
+            <span class="dest-card__badge">Océan Indien</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">Maldives</h3>
+            <p class="dest-card__desc">Bungalows sur pilotis, lagons cristallins et couchers de soleil spectaculaires.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>2 400 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 6 – France -->
+        <article class="dest-card reveal">
+          <div class="dest-card__img-wrap">
+            <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80')"></div>
+            <span class="dest-card__badge">Europe</span>
+          </div>
+          <div class="dest-card__body">
+            <h3 class="dest-card__name">France</h3>
+            <p class="dest-card__desc">Art de vivre parisien, châteaux de la Loire et Côte d'Azur ensoleillée.</p>
+            <div class="dest-card__footer">
+              <span class="dest-card__price">À partir de <strong>620 €</strong></span>
+              <a href="#contact" class="btn btn--sm btn--gold">Voir plus</a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /destinations__grid -->
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       POURQUOI DCOLLECTIVE ?
+  ============================================= -->
+  <section class="section why-us" id="why-us">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Notre promesse</p>
+        <h2 class="section__title">Pourquoi choisir DCOLLECTIVE ?</h2>
+        <p class="section__subtitle">Un service d'exception pensé pour les voyageurs exigeants.</p>
+      </div>
+
+      <div class="why-us__grid">
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG Guides -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M32 20l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Guides professionnels</h3>
+          <p class="why-card__text">Des experts locaux passionnés vous accompagnent à chaque étape de votre aventure.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG Sécurité -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 4L8 10v14c0 9.941 6.93 18.337 16 20.485C33.07 42.337 40 33.941 40 24V10L24 4z" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M17 24l5 5 9-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Sécurité garantie</h3>
+          <p class="why-card__text">Votre sérénité est notre priorité : protocoles rigoureux et partenaires certifiés.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG Prix -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 14v4M24 30v4M19 20h7.5a2.5 2.5 0 010 5h-5a2.5 2.5 0 000 5H29" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Meilleurs prix</h3>
+          <p class="why-card__text">Nous négocions les meilleures offres pour vous offrir un luxe accessible.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG 24h -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 14v10l6 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Assistance 24h/24</h3>
+          <p class="why-card__text">Notre équipe est disponible à tout moment, où que vous soyez dans le monde.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG Paiement -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="6" y="12" width="36" height="24" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M6 20h36" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="12" y="28" width="8" height="3" rx="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Paiement sécurisé</h3>
+          <p class="why-card__text">Transactions cryptées et options de paiement flexibles pour votre tranquillité.</p>
+        </div>
+
+        <div class="why-card reveal">
+          <div class="why-card__icon">
+            <!-- SVG Premium -->
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 6l4.9 9.9L40 17.6l-8 7.8 1.9 11-9.9-5.2L14.1 36.4l1.9-11L8 17.6l11.1-1.7L24 6z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Service Premium</h3>
+          <p class="why-card__text">Une expérience sur-mesure, du premier contact jusqu'à votre retour à domicile.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       NOS SERVICES
+  ============================================= -->
+  <section class="section services" id="services">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Ce que nous offrons</p>
+        <h2 class="section__title">Nos Services</h2>
+        <p class="section__subtitle">De la planification au retour, nous gérons tout pour vous.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card reveal">
+          <div class="service-card__num">01</div>
+          <h3 class="service-card__title">Voyages organisés</h3>
+          <p class="service-card__text">Circuits clés en main incluant hébergement, transport et activités soigneusement sélectionnés.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">02</div>
+          <h3 class="service-card__title">Billetterie</h3>
+          <p class="service-card__text">Recherche et réservation des meilleurs tarifs aériens sur toutes les compagnies mondiales.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">03</div>
+          <h3 class="service-card__title">Réservation d'hôtel</h3>
+          <p class="service-card__text">Sélection rigoureuse d'établissements 4★ et 5★ partout dans le monde.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">04</div>
+          <h3 class="service-card__title">Visa &amp; Formalités</h3>
+          <p class="service-card__text">Accompagnement complet dans vos démarches administratives et demandes de visa.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">05</div>
+          <h3 class="service-card__title">Excursions</h3>
+          <p class="service-card__text">Activités authentiques et sorties privatives pour vivre des moments uniques sur place.</p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">06</div>
+          <h3 class="service-card__title">Location de voitures</h3>
+          <p class="service-card__text">Flotte premium disponible dans vos destinations pour explorer à votre rythme.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       GALERIE
+  ============================================= -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">En images</p>
+        <h2 class="section__title">Galerie</h2>
+        <p class="section__subtitle">Un avant-goût de ce qui vous attend.</p>
+      </div>
+
+      <div class="gallery__grid">
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+        <div class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=90">
+          <div class="gallery__img" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80')"></div>
+          <div class="gallery__overlay"><span>Voir</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Affichage image" hidden>
+      <button class="lightbox__close" id="lightboxClose" aria-label="Fermer">&times;</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="Image de voyage" />
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       TÉMOIGNAGES
+  ============================================= -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Ils nous font confiance</p>
+        <h2 class="section__title">Témoignages</h2>
+        <p class="section__subtitle">Vos souvenirs, notre plus belle récompense.</p>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testi-card reveal">
+          <div class="testi-card__stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="testi-card__quote">"Un voyage au Maroc absolument parfait ! Chaque détail avait été pensé : hôtels magnifiques, guide passionné, et une immersion culturelle rare. Je recommande DCOLLECTIVE les yeux fermés."</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background-image:url('https://i.pravatar.cc/80?img=47')"></div>
+            <div>
+              <strong class="testi-card__name">Fatou Diallo</strong>
+              <span class="testi-card__origin">Dakar, Sénégal</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-card__stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="testi-card__quote">"Les Maldives avec DCOLLECTIVE, c'était la lune de miel dont nous avions toujours rêvé. Organisation impeccable, surprise romantique à l'arrivée. Merci infiniment pour ce moment magique !"</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background-image:url('https://i.pravatar.cc/80?img=32')"></div>
+            <div>
+              <strong class="testi-card__name">Amine &amp; Sara Benali</strong>
+              <span class="testi-card__origin">Casablanca, Maroc</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-card__stars" aria-label="5 étoiles">★★★★★</div>
+          <p class="testi-card__quote">"Dubaï en famille avec trois enfants, on pensait que ce serait compliqué. DCOLLECTIVE a tout anticipé : transferts, activités adaptées, restaurants, hôtel fantastique. Voyage sans stress du début à la fin."</p>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background-image:url('https://i.pravatar.cc/80?img=12')"></div>
+            <div>
+              <strong class="testi-card__name">Jean-Pierre Kouamé</strong>
+              <span class="testi-card__origin">Abidjan, Côte d'Ivoire</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       STATISTIQUES
+  ============================================= -->
+  <section class="section stats" id="stats">
+    <div class="container stats__grid">
+
+      <div class="stat-item reveal">
+        <span class="stat-item__number" data-target="4800">0</span>
+        <span class="stat-item__label">Clients satisfaits</span>
+      </div>
+
+      <div class="stat-item reveal">
+        <span class="stat-item__number" data-target="62">0</span>
+        <span class="stat-item__label">Pays visités</span>
+      </div>
+
+      <div class="stat-item reveal">
+        <span class="stat-item__number" data-target="340">0</span>
+        <span class="stat-item__label">Circuits proposés</span>
+      </div>
+
+      <div class="stat-item reveal">
+        <span class="stat-item__number" data-target="12">0</span>
+        <span class="stat-item__label">Années d'expérience</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FAQ
+  ============================================= -->
+  <section class="section faq" id="faq">
+    <div class="container">
+
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Vos questions</p>
+        <h2 class="section__title">FAQ</h2>
+        <p class="section__subtitle">Tout ce que vous devez savoir avant de partir.</p>
+      </div>
+
+      <div class="faq__list reveal">
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            Comment effectuer une réservation ?
+            <span class="faq__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq__answer">
+            <p>Il vous suffit de remplir le formulaire de contact ci-dessous en précisant votre destination, vos dates et vos préférences. Un de nos conseillers vous contactera sous 24h pour finaliser votre réservation et vous envoyer un devis personnalisé.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            Peut-on annuler ou modifier sa réservation ?
+            <span class="faq__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq__answer">
+            <p>Oui. Nous proposons une politique d'annulation flexible selon les conditions de chaque prestataire. En général, les annulations effectuées plus de 30 jours avant le départ sont remboursées intégralement. Au-delà, des frais peuvent s'appliquer. Consultez votre conseiller pour les détails de votre dossier.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            Quels sont les moyens de paiement acceptés ?
+            <span class="faq__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq__answer">
+            <p>Nous acceptons les virements bancaires, les cartes de crédit (Visa, Mastercard), Orange Money, Wave ainsi que les paiements en espèces en agence. Un paiement en plusieurs fois est également possible pour les montants supérieurs à 500 €.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            Les vols sont-ils inclus dans les forfaits ?
+            <span class="faq__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq__answer">
+            <p>Cela dépend du forfait choisi. Nos formules "Tout inclus" intègrent vols, hébergement et transferts. D'autres formules proposent uniquement l'hébergement et les activités, vous laissant libre de réserver vos billets. Votre conseiller vous présentera toutes les options disponibles.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            Avez-vous des offres pour les voyages de groupe ?
+            <span class="faq__icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq__answer">
+            <p>Absolument ! DCOLLECTIVE propose des tarifs préférentiels pour les groupes à partir de 10 personnes (voyages d'entreprise, séminaires, pèlerinages, voyages scolaires). Contactez-nous pour un devis sur-mesure adapté à vos besoins.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       CONTACT
+  ============================================= -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+
+      <div class="contact__info reveal">
+        <p class="section__eyebrow">Parlons voyage</p>
+        <h2 class="section__title">Contactez-nous</h2>
+        <p class="contact__desc">Prêt à vivre une expérience inoubliable ? Notre équipe est là pour créer votre voyage de rêve.</p>
+
+        <ul class="contact__details">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+            <span>123 Avenue des Voyages, Dakar, Sénégal</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+            <span>+221 33 000 00 00</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+            <span>contact@dcollective.com</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Formulaire -->
+      <form class="contact__form reveal" id="contactForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Nom complet <span aria-hidden="true">*</span></label>
+            <input type="text" id="fname" name="fname" placeholder="Votre nom" required autocomplete="name" />
+            <span class="form-error" id="fnameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="femail" name="femail" placeholder="votre@email.com" required autocomplete="email" />
+            <span class="form-error" id="femailError"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fphone">Téléphone <span aria-hidden="true">*</span></label>
+            <input type="tel" id="fphone" name="fphone" placeholder="+221 7X XXX XX XX" required autocomplete="tel" />
+            <span class="form-error" id="fphoneError"></span>
+          </div>
+          <div class="form-group">
+            <label for="fdestination">Destination souhaitée</label>
+            <select id="fdestination" name="fdestination">
+              <option value="">-- Choisir --</option>
+              <option>Sénégal</option>
+              <option>Maroc</option>
+              <option>Zanzibar</option>
+              <option>Dubaï</option>
+              <option>Maldives</option>
+              <option>France</option>
+              <option>Autre</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fmessage">Message <span aria-hidden="true">*</span></label>
+          <textarea id="fmessage" name="fmessage" rows="5" placeholder="Décrivez votre projet de voyage..." required></textarea>
+          <span class="form-error" id="fmessageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--full">Envoyer ma demande</button>
+        <p class="form-success" id="formSuccess" hidden>✓ Merci ! Votre message a bien été envoyé. Nous vous répondons sous 24h.</p>
+
+      </form>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <!-- Colonne 1 : Logo + tagline -->
+      <div class="footer__col footer__brand">
+        <a href="#hero" class="nav__logo footer__logo">
+          <span class="logo__d">D</span><span class="logo__collective">COLLECTIVE</span>
+        </a>
+        <p class="footer__tagline">Des expériences uniques,<br>des destinations inoubliables.</p>
+        <div class="footer__social">
+          <!-- Facebook -->
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <!-- Twitter / X -->
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="#" class="footer__social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Colonne 2 : Liens rapides -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Navigation</h4>
+        <ul class="footer__links">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#why-us">Pourquoi nous</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Galerie</a></li>
+          <li><a href="#testimonials">Témoignages</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 3 : Destinations -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Destinations</h4>
+        <ul class="footer__links">
+          <li><a href="#contact">Sénégal</a></li>
+          <li><a href="#contact">Maroc</a></li>
+          <li><a href="#contact">Zanzibar</a></li>
+          <li><a href="#contact">Dubaï</a></li>
+          <li><a href="#contact">Maldives</a></li>
+          <li><a href="#contact">France</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 4 : Contact -->
+      <div class="footer__col">
+        <h4 class="footer__heading">Coordonnées</h4>
+        <address class="footer__address">
+          <p>123 Avenue des Voyages<br>Dakar, Sénégal</p>
+          <p><a href="tel:+221330000000">+221 33 000 00 00</a></p>
+          <p><a href="mailto:contact@dcollective.com">contact@dcollective.com</a></p>
+        </address>
+      </div>
+
+    </div>
+
+    <!-- Barre de copyright -->
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> DCOLLECTIVE. Tous droits réservés.</p>
+        <p>Conçu avec passion pour les voyageurs d'exception.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- =============================================
+       BOUTON RETOUR EN HAUT
+  ============================================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
